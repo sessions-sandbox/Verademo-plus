@@ -48,8 +48,7 @@ public class FuzzySearchConfig {
     @SuppressWarnings("unchecked")
     private void loadConfiguration() {
         try {
-            Constructor constructor = new Constructor();
-            Yaml yaml = new Yaml(constructor);
+            Yaml yaml = new Yaml();
             InputStream inputStream = this.getClass()
                 .getClassLoader()
                 .getResourceAsStream("fuzzy-search-config.yaml");
